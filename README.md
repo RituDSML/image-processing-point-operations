@@ -30,16 +30,6 @@ Log Transformation
 
 Gamma Correction
 
-Technologies Used
-
-Python
-
-NumPy
-
-OpenCV
-
-Matplotlib
-
 Project Structure
 
 image-processing-point-operations/
@@ -57,26 +47,6 @@ image-processing-point-operations/
 │
 ├── .gitignore
 └── requirements.txt
-
-Running the Project
-
-Clone the repository:
-
-git clone https://github.com/RituDSML/image-processing-point-operations.git
-
-Navigate to the project directory:
-
-cd image-processing-point-operations
-
-Install the dependencies:
-
-pip install -r requirements.txt
-
-Run the project:
-
-python src/main.py
-
-Processed images will be saved in data/processed/.
 
 Project Goals
 
